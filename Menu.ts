@@ -1,8 +1,7 @@
 import input = require('readline-sync');
 import { colors } from './src/util/Colors';
 import { ProdutoController } from './src/controler/ProdutoController';
-import { Produto } from './src/model/Produto';
-
+import { ProdutoDigital } from './src/model/ProdutoDigital';
 
 export function main() {
 
@@ -13,13 +12,13 @@ export function main() {
     let opcao, precoProduto, qntProduto, id: number;
     let nomeProduto: string;
 
-    let prod1: Produto = new Produto(produtos.gerarId(), 'Teclado Gamer', 1025, 5);
+    let prod1: ProdutoDigital = new ProdutoDigital(produtos.gerarId(), 'Teclado Gamer', 1025, 5);
     produtos.cadastrar(prod1);
 
-    let prod2: Produto = new Produto(produtos.gerarId(), 'Smartphone Xiaomi', 2360, 10);
+    let prod2: ProdutoDigital = new ProdutoDigital(produtos.gerarId(), 'Smartphone Xiaomi', 2360, 10);
     produtos.cadastrar(prod2);
 
-    let prod3: Produto = new Produto(produtos.gerarId(), 'Smart Tv', 1049, 8);
+    let prod3: ProdutoDigital = new ProdutoDigital(produtos.gerarId(), 'Smart Tv', 1049, 8);
     produtos.cadastrar(prod3);
 
 
@@ -67,7 +66,7 @@ export function main() {
                 console.log('Quantidade: ');
                 qntProduto = input.questionInt("");
 
-                const novoProduto = new Produto(
+                const novoProduto = new ProdutoDigital(
                     produtos.gerarId(),
                     nomeProduto,
                     precoProduto,

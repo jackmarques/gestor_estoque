@@ -1,6 +1,6 @@
 
 // criando a classe produto e os atributos que podem conter nele
-export class Produto {
+export abstract class Produto {
 
     private _idProduto: number;
     private _nomeProduto: string;
